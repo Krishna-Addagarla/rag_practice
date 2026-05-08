@@ -1,0 +1,6 @@
+langchain # For Core LangChain functionalities
+langchain-community # For Community Modules
+langchain_text_splitters # For Text Splitters
+langchain_openai  # For Vector Embeddings
+langchain_chroma # For VectorDB
+python-dotenv # For Environment Variables
