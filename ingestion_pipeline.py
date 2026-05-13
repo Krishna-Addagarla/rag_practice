@@ -3,6 +3,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
 from langchain_community.document_loaders import TextLoader, DirectoryLoader
+from langchain_huggingface import HuggingFaceEmbeddings
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -41,7 +42,8 @@ def split_documents(documents,chunk_size = 1000, chunk_overlap = 200):
 
 
 def create_vectore_store(chunks,persist_directory="db/chroma_db"):
-    embedding_model = OpenAIEmbeddings("text-embedding-3-small")
+    #embedding_model = OpenAIEmbeddings(model="text-embedding-3-small")
+    embedding_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
     VectorStore = Chroma.from_documents(
         documents=chunks,
