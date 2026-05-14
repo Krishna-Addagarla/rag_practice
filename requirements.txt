@@ -6,3 +6,4 @@ langchain_chroma # For VectorDB
 python-dotenv # For Environment Variables
 sentence-transformers # For Sentence Transformers
 langchain-huggingface # For HuggingFace Embeddings
+langchain_groq # For Groq LLM Integration
